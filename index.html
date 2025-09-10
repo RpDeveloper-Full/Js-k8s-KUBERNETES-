@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demo k8s con JS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Kubernetes Dashboard (Demo)</h1>
+  </header>
+
+  <main>
+    <button id="loadPods">📦 Cargar Pods</button>
+    <table id="podsTable">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Namespace</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Los pods se insertan con JS -->
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>Ejemplo visual con k8s + JavaScript</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
